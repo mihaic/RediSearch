@@ -658,6 +658,8 @@ static int parseVectorField_GetQuantBits(ArgsCursor *ac, VecSimSvsQuantBits *qua
     *quantBits = VecSimSvsQuant_4x8_LeanVec;
   else if (STR_EQCASE(quantBitsStr, len, VECSIM_LEANVEC_8X8))
     *quantBits = VecSimSvsQuant_8x8_LeanVec;
+  else if (STR_EQCASE(quantBitsStr, len, VECSIM_LVQ_SCALAR))
+    *quantBits = VecSimSvsQuant_Scalar;
   else
     return AC_ERR_ENOENT;
   return AC_OK;

@@ -326,6 +326,7 @@ const char *VecSimSvsCompression_ToString(VecSimSvsQuantBits quantBits) {
   }
   // Otherwise, we are running on intel machine, and we return the appropriate quantization mode.
   switch (quantBits) {
+    case VecSimSvsQuant_Scalar: return VECSIM_LVQ_SCALAR;
     case VecSimSvsQuant_4: return VECSIM_LVQ_4;
     case VecSimSvsQuant_8: return VECSIM_LVQ_8;
     case VecSimSvsQuant_4x4: return VECSIM_LVQ_4X4;
